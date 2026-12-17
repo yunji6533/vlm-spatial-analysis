@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 378" role="img" aria-labelledby="title desc">
+<title id="title">같은 책상의 첫 판독과 재검색 결과</title>
+<desc id="desc">컵과 책을 발견하고, 첫 판독에 없던 조명을 재검색했다. 컵 한 개의 중복 영역을 제외했고 두 영역은 보류했다.</desc>
+<defs>
+ <style>text{font-family:Arial,'Malgun Gothic',sans-serif;fill:#162f43} .tag{font: bold 13px monospace;fill:white}.outline{fill:none;stroke-width:2;stroke:#01775f} .uncertain{stroke:#b05e12;stroke-dasharray:5 4} .muted{font-size:14px;fill:#4b6577}</style>
+ <g id="desk">
+  <rect width="436" height="208" rx="12" fill="#edf3f6"/>
+  <path d="M0 158 H436 V176 H0Z" fill="#bcced4"/>
+  <path d="M25 176H47V208H25ZM389 176H411V208H389Z" fill="#9ab4bf"/>
+  <g fill="#7eb0bf"><path d="M45 107H89V147Q89 158 78 158H56Q45 158 45 147Z"/><path d="M89 117H96Q116 128 96 142H89" fill="none" stroke="#7eb0bf" stroke-width="7"/></g>
+  <path d="M201 111H237V152Q237 158 231 158H207Q201 158 201 152Z" fill="#ce8572"/>
+  <path d="M237 120H242Q258 131 242 141H237" fill="none" stroke="#ce8572" stroke-width="6"/>
+  <rect x="116" y="138" width="66" height="20" rx="3" fill="#506881"/><path d="M122 144H182V152H122Z" fill="#fff"/>
+  <path d="M377 156V68L349 37" fill="none" stroke="#435c6a" stroke-width="6"/><path d="M340 40L357 34L376 67H322Z" fill="#e6aa4b"/><rect x="352" y="151" width="50" height="7" rx="3" fill="#435c6a"/>
+  <path d="M276 158V113Q306 80 328 113V158" fill="#abbac4"/><rect x="9" y="141" width="19" height="17" fill="#c6d2d9"/>
+  <g class="outline"><rect x="41" y="101" width="68" height="59"/><rect x="111" y="133" width="76" height="28"/><rect x="196" y="106" width="58" height="55"/></g>
+  <g fill="#01775f"><path d="M40 82h22v20H40zM110 114h22v20h-22zM195 87h22v20h-22z"/></g>
+  <g class="tag"><text class="tag" x="47" y="97">A</text><text class="tag" x="117" y="129">D</text><text class="tag" x="202" y="102">C</text></g>
+  <g class="outline uncertain"><rect x="271" y="98" width="61" height="63"/><rect x="5" y="136" width="27" height="25"/></g>
+ </g>
+</defs>
+<rect width="960" height="378" fill="#fff" rx="16"/>
+<g font-size="19" font-weight="bold"><text x="28" y="38">01　첫 판독 · 3개 채택</text><text x="496" y="38">02　조명 재검색 · 4개 채택</text></g>
+<g transform="translate(28 61)"><use href="#desk"/><rect x="48" y="105" width="68" height="59" stroke="#ad4164" class="outline" style="stroke:#ad4164;stroke-dasharray:4 3"/><rect x="94" y="85" width="22" height="20" fill="#ad4164"/><text class="tag" x="101" y="100">B</text></g>
+<g transform="translate(496 61)"><use href="#desk"/><rect x="319" y="24" width="88" height="138" class="outline"/><rect x="318" y="5" width="22" height="20" fill="#01775f"/><text class="tag" x="325" y="20">G</text></g>
+<g font-size="16" font-weight="bold"><text x="28" y="303">A와 B는 같은 컵 · C는 다른 컵</text><text x="496" y="303">컵 2개, 책 1권, 조명 1개</text></g>
+<text x="28" y="330" class="muted">분홍 점선은 중복 후보, 주황 점선은 미등록·보류 영역</text>
+<text x="496" y="330" class="muted">두 번의 판독이 일치한 G를 추가</text>
+<text x="28" y="358" class="muted">합성 예제의 판정 과정을 설명하기 위해 그린 모식도</text>
+</svg>
